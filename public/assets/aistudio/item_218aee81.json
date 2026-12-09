@@ -1,0 +1,92 @@
+[
+	{
+		"name" : "afternoontea",
+		"type" : "소비아이템",
+		"grade" : "고급",
+		"min_day" : 21
+	},
+	{
+		"name" : "antler",
+		"type" : "소비아이템",
+		"grade" : "희귀",
+		"min_day" : 32
+	},
+	{
+		"name" : "cake",
+		"type" : "소비아이템",
+		"grade" : "희귀",
+		"min_day" : 13
+	},
+	{
+		"name" : "candy",
+		"type" : "재화",
+		"grade" : "일반",
+		"min_day" : 1
+	},
+	{
+		"name" : "dream",
+		"type" : "소비아이템",
+		"grade" : "고급",
+		"min_day" : 4
+	},
+	{
+		"name" : "grapevine",
+		"type" : "재화",
+		"grade" : "히든",
+		"min_day" : 12
+	},
+	{
+		"name" : "herb",
+		"type" : "소비아이템",
+		"grade" : "일반",
+		"min_day" : 3
+	},
+	{
+		"name" : "hotelkey",
+		"type" : "소비아이템",
+		"grade" : "히든",
+		"min_day" : 28
+	},
+	{
+		"name" : "luck",
+		"type" : "스탯",
+		"grade" : "일반",
+		"min_day" : 1
+	},
+	{
+		"name" : "oil",
+		"type" : "소비아이템",
+		"grade" : "고급",
+		"min_day" : 8
+	},
+	{
+		"name" : "perfume",
+		"type" : "소비아이템",
+		"grade" : "일반",
+		"min_day" : 1
+	},
+	{
+		"name" : "pinecone",
+		"type" : "지속아이템",
+		"grade" : "희귀",
+		"min_day" : 32
+	},
+	{
+		"name" : "scissors",
+		"type" : "지속아이템",
+		"grade" : "고급",
+		"min_day" : 7
+	},
+	{
+		"name" : "stamina",
+		"type" : "스탯",
+		"grade" : "일반",
+		"min_day" : 1
+	},
+	{
+		"name" : "wing",
+		"type" : "지속아이템",
+		"grade" : "희귀",
+		"min_day" : 12
+	}
+]

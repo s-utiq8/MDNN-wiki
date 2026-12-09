@@ -1,0 +1,66 @@
+[
+	{
+		"name" : "angel",
+		"item" : "wing",
+		"difficulty" : 4,
+		"relation" : "SHA",
+		"note" : "시간 흐름 조절 가능",
+		"unlock requirements" : "wing 파괴"
+	},
+	{
+		"name" : "bloodrobot",
+		"item" : "stamina",
+		"difficulty" : 3,
+		"relation" : "SRF",
+		"note" : "흡혈로 체력 회복 가능",
+		"unlock requirements" : "재조정 1회"
+	},
+	{
+		"name" : "cast",
+		"item" : "hotelkey",
+		"difficulty" : 5,
+		"relation" : "MNS",
+		"note" : "특수 일차를 제외한 모든 일차를 조건 하에 배속 가능",
+		"unlock requirements" : "hotelkey 습득"
+	},
+	{
+		"name" : "doll",
+		"item" : "herb",
+		"difficulty" : 1,
+		"relation" : "TTL",
+		"note" : "기본. 허브 차 효능 x2",
+		"unlock requirements" : ""
+	},
+	{
+		"name" : "gardener",
+		"item" : "afternoontea",
+		"difficulty" : 2,
+		"relation" : "DER",
+		"note" : "원료 수급 속도에 3배의 보정을 받음",
+		"unlock requirements" : "scissors 최종 강화"
+	},
+	{
+		"name" : "human",
+		"item" : "luck",
+		"difficulty" : 4,
+		"relation" : "SHA",
+		"note" : "행운 수치 상승 하락에 3배의 보정을 받음",
+		"unlock requirements" : ""
+	},
+	{
+		"name" : "mentalillness",
+		"item" : "dream",
+		"difficulty" : 2,
+		"relation" : "ISN",
+		"note" : "물약 제조 속도에 유동적인 보정을 받음",
+		"unlock requirements" : "플레이 시간 10시간 돌파"
+	},
+	{
+		"name" : "sugarhigh",
+		"item" : "cake",
+		"difficulty" : 3,
+		"relation" : "CNV",
+		"note" : "캔디 수급 물량에 2배의 보정을 받음, 기본 케이크 1 장착",
+		"unlock requirements" : "Birthdayblue 조우"
+	}
+]

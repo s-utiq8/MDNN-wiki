@@ -1,0 +1,32 @@
+[
+	{
+		"name" : "center",
+		"atmosphere" : "nightfall",
+		"tendency" : "quiet"
+	},
+	{
+		"name" : "east",
+		"atmosphere" : "sunset glow",
+		"tendency" : "opera"
+	},
+	{
+		"name" : "north",
+		"atmosphere" : "daybreak",
+		"tendency" : "recital"
+	},
+	{
+		"name" : "outside",
+		"atmosphere" : "범주화 불가",
+		"tendency" : "범주화 불가"
+	},
+	{
+		"name" : "south",
+		"atmosphere" : "noon",
+		"tendency" : "playground"
+	},
+	{
+		"name" : "west",
+		"atmosphere" : "midnight",
+		"tendency" : "theater"
+	}
+]

@@ -1,0 +1,242 @@
+[
+	{
+		"day" : 1,
+		"risk_level" : "안심",
+		"day_type" : "일반",
+		"event" : "start"
+	},
+	{
+		"day" : 2,
+		"risk_level" : "안심",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 3,
+		"risk_level" : "안심",
+		"day_type" : "일반",
+		"event" : "물약 기능 해금"
+	},
+	{
+		"day" : 4,
+		"risk_level" : "안심",
+		"day_type" : "특수",
+		"event" : "Insomnia 방문"
+	},
+	{
+		"day" : 5,
+		"risk_level" : "안심",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 6,
+		"risk_level" : "안심",
+		"day_type" : "일반",
+		"event" : "night 개방"
+	},
+	{
+		"day" : 7,
+		"risk_level" : "안심",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 8,
+		"risk_level" : "안심",
+		"day_type" : "특수",
+		"event" : "Hairdresser 방문"
+	},
+	{
+		"day" : 9,
+		"risk_level" : "낮음",
+		"day_type" : "일반",
+		"event" : "Sheriff"
+	},
+	{
+		"day" : 10,
+		"risk_level" : "낮음",
+		"day_type" : "일반",
+		"event" : "Sheriff"
+	},
+	{
+		"day" : 11,
+		"risk_level" : "낮음",
+		"day_type" : "일반",
+		"event" : "Sheriff"
+	},
+	{
+		"day" : 12,
+		"risk_level" : "낮음",
+		"day_type" : "특수",
+		"event" : "Epigrape 출현"
+	},
+	{
+		"day" : 13,
+		"risk_level" : "낮음",
+		"day_type" : "일반",
+		"event" : "전투용 증가"
+	},
+	{
+		"day" : 14,
+		"risk_level" : "낮음",
+		"day_type" : "일반",
+		"event" : "전투용 증가"
+	},
+	{
+		"day" : 15,
+		"risk_level" : "낮음",
+		"day_type" : "일반",
+		"event" : "전투용 증가"
+	},
+	{
+		"day" : 16,
+		"risk_level" : "심각",
+		"day_type" : "특수",
+		"event" : "Neversleep 분기점"
+	},
+	{
+		"day" : 17,
+		"risk_level" : "조심",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 18,
+		"risk_level" : "조심",
+		"day_type" : "일반",
+		"event" : ""
+	},
+	{
+		"day" : 19,
+		"risk_level" : "조심",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 20,
+		"risk_level" : "심각",
+		"day_type" : "특수",
+		"event" : "Canival 습격"
+	},
+	{
+		"day" : 21,
+		"risk_level" : "경계",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 22,
+		"risk_level" : "경계",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 23,
+		"risk_level" : "경계",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 24,
+		"risk_level" : "경계",
+		"day_type" : "일반",
+		"event" : "시간 2배 증가"
+	},
+	{
+		"day" : 25,
+		"risk_level" : "경계",
+		"day_type" : "일반",
+		"event" : "낮 시간 물약 구매 발생"
+	},
+	{
+		"day" : 26,
+		"risk_level" : "조심",
+		"day_type" : "일반",
+		"event" : "Tythl 레시피"
+	},
+	{
+		"day" : 27,
+		"risk_level" : "경계",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 28,
+		"risk_level" : "낮음",
+		"day_type" : "특수",
+		"event" : "Hotelier 대거방문"
+	},
+	{
+		"day" : 29,
+		"risk_level" : "경계",
+		"day_type" : "일반",
+		"event" : "전투 물량 증가"
+	},
+	{
+		"day" : 30,
+		"risk_level" : "경계",
+		"day_type" : "일반",
+		"event" : "전투 물량 증가"
+	},
+	{
+		"day" : 31,
+		"risk_level" : "경계",
+		"day_type" : "일반",
+		"event" : "전투 물량 증가"
+	},
+	{
+		"day" : 32,
+		"risk_level" : "경계",
+		"day_type" : "특수",
+		"event" : "시간 3배 증가"
+	},
+	{
+		"day" : 33,
+		"risk_level" : "심각",
+		"day_type" : "일반",
+		"event" : "Sheriff 위험도 증가"
+	},
+	{
+		"day" : 34,
+		"risk_level" : "심각",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 35,
+		"risk_level" : "심각",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 36,
+		"risk_level" : "심각",
+		"day_type" : "특수",
+		"event" : "악마 숭배, Insomnia"
+	},
+	{
+		"day" : 37,
+		"risk_level" : "급박",
+		"day_type" : "일반",
+		"event" : ""
+	},
+	{
+		"day" : 38,
+		"risk_level" : "급박",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 39,
+		"risk_level" : "급박",
+		"day_type" : "일반",
+		"event" : null
+	},
+	{
+		"day" : 40,
+		"risk_level" : "안심",
+		"day_type" : "특수",
+		"event" : "엔딩"
+	}
+]

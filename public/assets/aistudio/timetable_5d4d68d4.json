@@ -1,0 +1,42 @@
+[
+	{
+		"time" : "동틀녘",
+		"busyness" : 1,
+		"difficulty" : 1
+	},
+	{
+		"time" : "아침",
+		"busyness" : 2,
+		"difficulty" : 3
+	},
+	{
+		"time" : "오전",
+		"busyness" : 2,
+		"difficulty" : 2
+	},
+	{
+		"time" : "한낮",
+		"busyness" : 3,
+		"difficulty" : 4
+	},
+	{
+		"time" : "오후",
+		"busyness" : 5,
+		"difficulty" : 4
+	},
+	{
+		"time" : "해질녘",
+		"busyness" : 4,
+		"difficulty" : 5
+	},
+	{
+		"time" : "어스름",
+		"busyness" : 2,
+		"difficulty" : 1
+	},
+	{
+		"time" : "밤",
+		"busyness" : 3,
+		"difficulty" : 3
+	}
+]

@@ -1,0 +1,6 @@
+{
+  "name": "MDNN — Mystic Day & Night Wiki",
+  "description": "Mystic Day and Night (MDNN) 게임의 40일 캘린더, 낮/밤 시간표, 도시 구역 성향, 캐릭터, 아이템, 종족 데이터를 탐색하고 관리하는 공식 아카이브 위키입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
